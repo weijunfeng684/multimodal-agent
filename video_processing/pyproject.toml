@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "video-trace"
+version = "1.0.0"
+description = "VideoTrace: URL/local video dataset QA — R_k, U, FPS_k, S_k, dynamic_range, N_clean."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "Pillow>=10.0.0",
+    "ImageHash>=4.3.1",
+    "numpy>=1.24.0",
+    "opencv-python-headless>=4.8.0",
+    "openpyxl>=3.1.0",
+]
+
+[project.scripts]
+videotrace = "video_trace.command_line:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["video_trace*"]

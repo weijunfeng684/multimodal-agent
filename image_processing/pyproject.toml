@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "luma-trace"
+version = "1.0.0"
+description = "LumaTrace: URL/local image dataset QA — R_k, U, SNR_dB, S_k, N_clean."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "Pillow>=10.0.0",
+    "ImageHash>=4.3.1",
+    "numpy>=1.24.0",
+    "opencv-python-headless>=4.8.0",
+    "openpyxl>=3.1.0",
+]
+
+[project.scripts]
+lumatrace = "luma_trace.command_line:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["luma_trace*"]

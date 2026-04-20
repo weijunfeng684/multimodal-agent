@@ -1,0 +1,2 @@
+[console_scripts]
+lumatrace = luma_trace.command_line:main

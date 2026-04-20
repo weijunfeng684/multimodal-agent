@@ -1,0 +1,496 @@
+{
+  "total_records": 30,
+  "successfully_loaded": 30,
+  "U": 9,
+  "N_clean": 30,
+  "phash_threshold": 8,
+  "clean_params": {
+    "url_max_retries": 5,
+    "url_retry_backoff_sec": 1.0
+  },
+  "input": "internet20_local10_dataset.csv",
+  "source_field_used": "source",
+  "per_record_report": "internet20_local10_report.jsonl",
+  "per_video": [
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_001",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_001",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_002",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_002",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_003",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_003",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_004",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_004",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_005",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_005",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_006",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_006",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_007",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_007",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_008",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_008",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_009",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_009",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_010",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_010",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_011",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_011",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_012",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_012",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_013",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_013",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_014",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_014",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_015",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_015",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_016",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_016",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_017",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_017",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_018",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_018",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_019",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_019",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_020",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4?seed=videotrace_small_020",
+      "ok": true,
+      "error": null,
+      "cluster_id": 0,
+      "R_k": 2073600,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "FPS_k": 30.0,
+      "S_k": 447.3951186655019,
+      "dynamic_range": 244.0,
+      "is_clean": true
+    },
+    {
+      "source": "local_upload_50/local_video_001.mp4",
+      "url": "local_upload_50/local_video_001.mp4",
+      "ok": true,
+      "error": null,
+      "cluster_id": 1,
+      "R_k": 76800,
+      "resolution": [
+        320,
+        240
+      ],
+      "FPS_k": 24.0,
+      "S_k": 441.92879255023524,
+      "dynamic_range": 10.0,
+      "is_clean": true
+    },
+    {
+      "source": "local_upload_50/local_video_002.mp4",
+      "url": "local_upload_50/local_video_002.mp4",
+      "ok": true,
+      "error": null,
+      "cluster_id": 2,
+      "R_k": 76800,
+      "resolution": [
+        320,
+        240
+      ],
+      "FPS_k": 24.0,
+      "S_k": 416.79153430837005,
+      "dynamic_range": 10.0,
+      "is_clean": true
+    },
+    {
+      "source": "local_upload_50/local_video_003.mp4",
+      "url": "local_upload_50/local_video_003.mp4",
+      "ok": true,
+      "error": null,
+      "cluster_id": 3,
+      "R_k": 76800,
+      "resolution": [
+        320,
+        240
+      ],
+      "FPS_k": 24.0,
+      "S_k": 373.89196449364556,
+      "dynamic_range": 10.0,
+      "is_clean": true
+    },
+    {
+      "source": "local_upload_50/local_video_004.mp4",
+      "url": "local_upload_50/local_video_004.mp4",
+      "ok": true,
+      "error": null,
+      "cluster_id": 3,
+      "R_k": 76800,
+      "resolution": [
+        320,
+        240
+      ],
+      "FPS_k": 24.0,
+      "S_k": 323.6385086584303,
+      "dynamic_range": 11.0,
+      "is_clean": true
+    },
+    {
+      "source": "local_upload_50/local_video_005.mp4",
+      "url": "local_upload_50/local_video_005.mp4",
+      "ok": true,
+      "error": null,
+      "cluster_id": 4,
+      "R_k": 76800,
+      "resolution": [
+        320,
+        240
+      ],
+      "FPS_k": 24.0,
+      "S_k": 296.1256052610609,
+      "dynamic_range": 10.0,
+      "is_clean": true
+    },
+    {
+      "source": "local_upload_50/local_video_006.mp4",
+      "url": "local_upload_50/local_video_006.mp4",
+      "ok": true,
+      "error": null,
+      "cluster_id": 5,
+      "R_k": 76800,
+      "resolution": [
+        320,
+        240
+      ],
+      "FPS_k": 24.0,
+      "S_k": 274.9153169510736,
+      "dynamic_range": 11.0,
+      "is_clean": true
+    },
+    {
+      "source": "local_upload_50/local_video_007.mp4",
+      "url": "local_upload_50/local_video_007.mp4",
+      "ok": true,
+      "error": null,
+      "cluster_id": 6,
+      "R_k": 76800,
+      "resolution": [
+        320,
+        240
+      ],
+      "FPS_k": 24.0,
+      "S_k": 256.2253816900465,
+      "dynamic_range": 11.0,
+      "is_clean": true
+    },
+    {
+      "source": "local_upload_50/local_video_008.mp4",
+      "url": "local_upload_50/local_video_008.mp4",
+      "ok": true,
+      "error": null,
+      "cluster_id": 7,
+      "R_k": 76800,
+      "resolution": [
+        320,
+        240
+      ],
+      "FPS_k": 24.0,
+      "S_k": 255.1492048195733,
+      "dynamic_range": 11.0,
+      "is_clean": true
+    },
+    {
+      "source": "local_upload_50/local_video_009.mp4",
+      "url": "local_upload_50/local_video_009.mp4",
+      "ok": true,
+      "error": null,
+      "cluster_id": 8,
+      "R_k": 76800,
+      "resolution": [
+        320,
+        240
+      ],
+      "FPS_k": 24.0,
+      "S_k": 254.6869559881422,
+      "dynamic_range": 11.0,
+      "is_clean": true
+    },
+    {
+      "source": "local_upload_50/local_video_010.mp4",
+      "url": "local_upload_50/local_video_010.mp4",
+      "ok": true,
+      "error": null,
+      "cluster_id": 8,
+      "R_k": 76800,
+      "resolution": [
+        320,
+        240
+      ],
+      "FPS_k": 24.0,
+      "S_k": 253.11822194205388,
+      "dynamic_range": 11.0,
+      "is_clean": true
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+Metadata-Version: 2.4
+Name: luma-trace
+Version: 1.0.0
+Summary: LumaTrace (流明轨迹): URL image dataset QA — R_k, U, SNR_dB, S_k, N_clean.
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: requests>=2.31.0
+Requires-Dist: Pillow>=10.0.0
+Requires-Dist: ImageHash>=4.3.1
+Requires-Dist: numpy>=1.24.0
+Requires-Dist: opencv-python-headless>=4.8.0
+Requires-Dist: openpyxl>=3.1.0
+
+# LumaTrace · 流明轨迹
+
+**English:** **LumaTrace** is a small Python toolkit for backend teams: follow each **image URL** through your dataset like a trail of light—measuring **resolution (R_k)**, **near-duplicate uniqueness (U)** via **pHash**, **blind SNR (SNR_dB)**, **sharpness (S_k)**, and a heuristic **clean row count (N_clean)**. Inputs: **CSV, Excel (.xlsx), JSON, JSONL** or in-memory URL lists. Outputs: **JSONL + summary JSON** (or use `process_dataset` in memory). CLI: **`lumatrace`**.
+
+**中文：****LumaTrace（流明轨迹）** 是面向后端的轻量 Python 包：沿数据集中每一条 **图片 URL** 追踪「光」与画质——计算 **分辨率 R_k**、**pHash 去重后的唯一图数 U**、**信噪比估计 SNR_dB**、**清晰度 S_k**，以及启发式 **内容干净条数 N_clean**。支持 **CSV / Excel（.xlsx）/ JSON / JSONL** 或内存 URL 列表；输出 **逐条 JSONL + 汇总 JSON**（亦可只用 `process_dataset` 不落盘）。命令行：**`lumatrace`**（或 `python -m luma_trace`）。
+
+> **English:** Not a compliance classifier. “Clean” is heuristic only.
+
+> **中文：**不能替代合规审核；「干净」仅为画质启发式。
+
+---
+
+## Module layout / 源码文件（专业命名）
+
+| File / 文件 | Role / 职责 |
+|-------------|-------------|
+| `luma_trace/__init__.py` | Package exports & version / 包导出与版本 |
+| `luma_trace/__main__.py` | `python -m luma_trace` entry / 模块方式启动 |
+| `luma_trace/per_image_metrics.py` | Single-image metrics (R_k, pHash, SNR_dB, S_k, clean_flags) / 单图指标 |
+| `luma_trace/perceptual_clustering.py` | pHash Hamming clustering (union–find) → **U** / 感知哈希聚类 |
+| `luma_trace/dataset_pipeline.py` | URL loaders, HTTP fetch, batch run, NDJSON + summary / 数据集流水线与报告 |
+| `luma_trace/command_line.py` | Argparse CLI (`lumatrace`) / 命令行 |
+| `main.py` | Dev launcher from repo root / 仓库根目录本地启动 |
+| `pyproject.toml` | Build & dependencies / 构建与依赖 |
+| `requirements.txt` | Pip requirements mirror / pip 依赖清单 |
+
+---
+
+## Five KPIs / 五项核心结果
+
+| # | Symbol | Meaning | Where / 位置 |
+|---|--------|---------|----------------|
+| 1 | **R_k** | Total pixels per image | `*.jsonl` → `R_k`; `summary` → `per_image[].R_k` |
+| 2 | **U** | Unique pHash clusters | `summary` top-level `U` |
+| 3 | **SNR_dB** | Blind SNR (dB) | `*.jsonl` → `SNR_dB`; `per_image[].SNR_dB` |
+| 4 | **S_k** | Laplacian sharpness | `*.jsonl` → `S_k`; `per_image[].S_k` |
+| 5 | **N_clean** | Rows passing clean heuristics | `summary` → `N_clean`; per-row `is_clean` |
+
+---
+
+## Install / 安装
+
+```bash
+cd image-url-processor   # or your clone path / 或你的克隆路径
+python -m venv .venv
+source .venv/bin/activate
+pip install -e .
+```
+
+---
+
+## Python API / 调用
+
+```python
+from pathlib import Path
+from luma_trace import run_file, process_dataset, load_urls
+
+run_file(Path("urls.csv"), "url", Path("report.jsonl"), phash_threshold=10, max_workers=8)
+
+urls = load_urls(Path("urls.xlsx"), "url")
+rows, summary = process_dataset(urls, phash_threshold=10, max_workers=8)
+```
+
+---
+
+## CLI / 命令行
+
+```bash
+lumatrace --input urls.xlsx --url-field url --out report.jsonl --workers 8
+python -m luma_trace --input urls.csv --out report.jsonl
+python main.py --input urls.csv --out report.jsonl
+```
+
+---
+
+## Migration / 旧名说明
+
+Earlier iterations used the package name `image_url_processor` and the script `imgproc`. **Replace imports** with `luma_trace` and the CLI with **`lumatrace`**.
+
+先前若使用 `image_url_processor` 与 `imgproc`，请改为 **`import luma_trace`** 及命令 **`lumatrace`**。
+
+---
+
+## License / 许可证
+
+Attach your organization’s license when distributing externally.  
+对外分发时请自行附加贵司许可证。

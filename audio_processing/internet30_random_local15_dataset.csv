@@ -1,0 +1,46 @@
+source,title,description,label
+https://raw.githubusercontent.com/anars/blank-audio/master/750-milliseconds-of-silence.mp3,internet random sample 1,"random internet audio sr=8000, ch=1, frames=294960",asr
+https://raw.githubusercontent.com/anars/blank-audio/master/30-seconds-of-silence.mp3,internet random sample 2,"random internet audio sr=8000, ch=1, frames=528768",asr
+https://raw.githubusercontent.com/anars/blank-audio/master/5-seconds-of-silence.mp3,internet random sample 3,"random internet audio sr=8000, ch=1, frames=328888",asr
+https://raw.githubusercontent.com/pytorch/audio/main/test/torchaudio_unittest/assets/kaldi_file_8000.wav,internet random sample 4,"random internet audio sr=16000, ch=1, frames=8000",asr
+https://raw.githubusercontent.com/anars/blank-audio/master/250-milliseconds-of-silence.mp3,internet random sample 5,"random internet audio sr=8000, ch=1, frames=290928",asr
+https://raw.githubusercontent.com/anars/blank-audio/master/1-minute-of-silence.mp3,internet random sample 6,"random internet audio sr=8000, ch=1, frames=768944",asr
+https://samplelib.com/lib/preview/mp3/sample-9s.mp3,internet random sample 7,"random internet audio sr=44100, ch=2, frames=422784",asr
+https://samplelib.com/lib/preview/mp3/sample-12s.mp3,internet random sample 8,"random internet audio sr=44100, ch=2, frames=563712",asr
+https://raw.githubusercontent.com/pytorch/audio/main/test/torchaudio_unittest/assets/steam-train-whistle-daniel_simon.mp3,internet random sample 9,"random internet audio sr=44100, ch=2, frames=276858",asr
+https://samplelib.com/lib/preview/wav/sample-12s.wav,internet random sample 10,"random internet audio sr=44100, ch=2, frames=563712",asr
+https://raw.githubusercontent.com/pytorch/audio/main/test/torchaudio_unittest/assets/vad-go-stereo-44100.wav,internet random sample 11,"random internet audio sr=44100, ch=2, frames=43339",asr
+https://raw.githubusercontent.com/anars/blank-audio/master/5-minutes-of-silence.mp3,internet random sample 12,"random internet audio sr=8000, ch=1, frames=2688760",asr
+https://raw.githubusercontent.com/anars/blank-audio/master/1-second-of-silence.mp3,internet random sample 13,"random internet audio sr=8000, ch=1, frames=296624",asr
+https://raw.githubusercontent.com/pytorch/audio/main/test/torchaudio_unittest/assets/kaldi_file.wav,internet random sample 14,"random internet audio sr=16000, ch=1, frames=20",asr
+https://samplelib.com/lib/preview/wav/sample-9s.wav,internet random sample 15,"random internet audio sr=44100, ch=2, frames=422784",asr
+https://samplelib.com/lib/preview/wav/sample-3s.wav,internet random sample 16,"random internet audio sr=44100, ch=2, frames=140928",asr
+https://samplelib.com/lib/preview/mp3/sample-15s.mp3,internet random sample 17,"random internet audio sr=44100, ch=2, frames=845568",asr
+https://raw.githubusercontent.com/anars/blank-audio/master/2-minutes-and-30-seconds-of-silence.mp3,internet random sample 18,"random internet audio sr=8000, ch=1, frames=1489072",asr
+https://samplelib.com/lib/preview/mp3/sample-3s.mp3,internet random sample 19,"random internet audio sr=44100, ch=2, frames=140928",asr
+https://raw.githubusercontent.com/pytorch/audio/main/test/torchaudio_unittest/assets/vad-go-mono-32000.wav,internet random sample 20,"random internet audio sr=32000, ch=1, frames=27308",asr
+https://raw.githubusercontent.com/anars/blank-audio/master/2-seconds-and-500-milliseconds-of-silence.mp3,internet random sample 21,"random internet audio sr=8000, ch=1, frames=308896",asr
+https://raw.githubusercontent.com/anars/blank-audio/master/15-seconds-of-silence.mp3,internet random sample 22,"random internet audio sr=8000, ch=1, frames=408960",asr
+https://samplelib.com/lib/preview/wav/sample-6s.wav,internet random sample 23,"random internet audio sr=44100, ch=2, frames=281856",asr
+https://raw.githubusercontent.com/pytorch/audio/main/test/torchaudio_unittest/assets/steam-train-whistle-daniel_simon.wav,internet random sample 24,"random internet audio sr=44100, ch=2, frames=276858",asr
+https://raw.githubusercontent.com/anars/blank-audio/master/10-seconds-of-silence.mp3,internet random sample 25,"random internet audio sr=8000, ch=1, frames=368640",asr
+https://raw.githubusercontent.com/anars/blank-audio/master/2-seconds-of-silence.mp3,internet random sample 26,"random internet audio sr=8000, ch=1, frames=304696",asr
+https://raw.githubusercontent.com/pytorch/audio/main/examples/libtorchaudio/data/input.wav,internet random sample 27,"random internet audio sr=16000, ch=1, frames=54400",asr
+https://raw.githubusercontent.com/anars/blank-audio/master/500-milliseconds-of-silence.mp3,internet random sample 28,"random internet audio sr=8000, ch=1, frames=292656",asr
+https://raw.githubusercontent.com/pytorch/audio/main/examples/libtorchaudio/data/rir.wav,internet random sample 29,"random internet audio sr=8000, ch=1, frames=2320",asr
+https://samplelib.com/lib/preview/mp3/sample-6s.mp3,internet random sample 30,"random internet audio sr=44100, ch=2, frames=281856",asr
+local_upload_15/local_audio_001.wav,local upload sample 1,locally generated upload test sample,asr
+local_upload_15/local_audio_002.wav,local upload sample 2,locally generated upload test sample,asr
+local_upload_15/local_audio_003.wav,local upload sample 3,locally generated upload test sample,asr
+local_upload_15/local_audio_004.wav,local upload sample 4,locally generated upload test sample,asr
+local_upload_15/local_audio_005.wav,local upload sample 5,locally generated upload test sample,asr
+local_upload_15/local_audio_006.wav,local upload sample 6,locally generated upload test sample,asr
+local_upload_15/local_audio_007.wav,local upload sample 7,locally generated upload test sample,asr
+local_upload_15/local_audio_008.wav,local upload sample 8,locally generated upload test sample,asr
+local_upload_15/local_audio_009.wav,local upload sample 9,locally generated upload test sample,asr
+local_upload_15/local_audio_010.wav,local upload sample 10,locally generated upload test sample,asr
+local_upload_15/local_audio_011.wav,local upload sample 11,locally generated upload test sample,asr
+local_upload_15/local_audio_012.wav,local upload sample 12,locally generated upload test sample,asr
+local_upload_15/local_audio_013.wav,local upload sample 13,locally generated upload test sample,asr
+local_upload_15/local_audio_014.wav,local upload sample 14,locally generated upload test sample,asr
+local_upload_15/local_audio_015.wav,local upload sample 15,locally generated upload test sample,asr
